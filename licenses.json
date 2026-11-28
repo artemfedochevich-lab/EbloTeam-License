@@ -1,3 +1,10 @@
 {
-  "keys": []
+  "keys": [
+    {
+      "key": "EBLO-B62303-DDA633-833FE8-5281E4",
+      "expiresAt": "2026-11-28T12:31:14.222Z",
+      "blocked": false,
+      "hwid": ""
+    }
+  ]
 }
